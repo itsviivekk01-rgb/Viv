@@ -1,0 +1,1871 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday my dear Sangeeta 💝😘</title>
+
+
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Dancing+Script:wght@500;600;700&display=swap');
+
+
+
+:root{
+
+  --pink:#ff77a8;
+
+  --deep:#e94e89;
+
+  --light:#fff0f6;
+
+  --cream:#fffafc;
+
+  --purple:#c7a6ff;
+
+  --text:#78465d;
+
+}
+
+
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+
+
+body{
+
+  margin:0;
+
+  min-height:100vh;
+
+  font-family:'Baloo 2',cursive;
+
+  color:var(--text);
+
+  background:
+
+    radial-gradient(circle at 10% 10%,#ffe1ed 0,transparent 30%),
+
+    radial-gradient(circle at 90% 80%,#eadcff 0,transparent 32%),
+
+    linear-gradient(135deg,#fff7fb,#ffeaf3);
+
+  overflow-x:hidden;
+
+}
+
+
+
+button,input{font:inherit}
+
+
+
+button{
+
+  border:0;
+
+  cursor:pointer;
+
+  transition:.25s;
+
+}
+
+
+
+button:hover{transform:translateY(-3px) scale(1.03)}
+
+
+
+#floaters{
+
+  position:fixed;
+
+  inset:0;
+
+  pointer-events:none;
+
+  overflow:hidden;
+
+  z-index:0;
+
+}
+
+
+
+.floater{
+
+  position:absolute;
+
+  bottom:-50px;
+
+  animation:floatUp linear forwards;
+
+  opacity:.7;
+
+}
+
+
+
+@keyframes floatUp{
+
+  to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+
+}
+
+
+
+#musicPlayer{
+
+  position:fixed;
+
+  width:1px;
+
+  height:1px;
+
+  opacity:.01;
+
+  left:-5px;
+
+  bottom:0;
+
+  pointer-events:none;
+
+}
+
+
+
+.app{
+
+  position:relative;
+
+  z-index:1;
+
+  width:min(100%,760px);
+
+  margin:auto;
+
+  padding:18px;
+
+  min-height:100vh;
+
+}
+
+
+
+.topline{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:8px 4px;
+
+  font-weight:700;
+
+}
+
+
+
+.logo{color:var(--deep);font-size:19px}
+
+
+
+.progress{
+
+  height:8px;
+
+  background:#f8d9e6;
+
+  border-radius:20px;
+
+  overflow:hidden;
+
+  margin:10px 0 22px;
+
+}
+
+
+
+#progressBar{
+
+  height:100%;
+
+  width:0%;
+
+  background:linear-gradient(90deg,#ff83b0,#c5a0ff);
+
+  border-radius:20px;
+
+  transition:.5s;
+
+}
+
+
+
+.screen{
+
+  display:none;
+
+  text-align:center;
+
+  min-height:72vh;
+
+  padding:26px 12px 45px;
+
+  animation:appear .55s ease;
+
+}
+
+
+
+.screen.active{
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  justify-content:center;
+
+}
+
+
+
+@keyframes appear{
+
+  from{opacity:0;transform:translateY(18px)}
+
+  to{opacity:1;transform:translateY(0)}
+
+}
+
+
+
+.card{
+
+  width:100%;
+
+  padding:30px 22px;
+
+  border:1px solid #ffffff;
+
+  border-radius:30px;
+
+  background:rgba(255,255,255,.78);
+
+  box-shadow:0 15px 45px rgba(210,110,150,.13);
+
+}
+
+
+
+h1{
+
+  color:var(--deep);
+
+  font-size:clamp(36px,8vw,62px);
+
+  line-height:1.12;
+
+  margin:10px 0;
+
+}
+
+
+
+h2{
+
+  color:var(--deep);
+
+  font-size:clamp(27px,6vw,39px);
+
+  line-height:1.2;
+
+  margin:10px 0 16px;
+
+}
+
+
+
+p{
+
+  font-size:18px;
+
+  line-height:1.6;
+
+  margin:10px auto;
+
+}
+
+
+
+.script{
+
+  font-family:'Dancing Script',cursive;
+
+  color:#e85d94;
+
+  font-size:clamp(32px,8vw,48px);
+
+}
+
+
+
+.emojiHero{
+
+  font-size:clamp(70px,18vw,115px);
+
+  margin:12px;
+
+  animation:bob 2.3s ease-in-out infinite;
+
+}
+
+
+
+@keyframes bob{
+
+  0%,100%{transform:translateY(0) rotate(-4deg)}
+
+  50%{transform:translateY(-13px) rotate(4deg)}
+
+}
+
+
+
+.btn{
+
+  display:inline-block;
+
+  color:white;
+
+  background:linear-gradient(135deg,#ff82ad,#ec5b98);
+
+  padding:13px 27px;
+
+  border-radius:40px;
+
+  font-size:18px;
+
+  font-weight:800;
+
+  box-shadow:0 8px 20px #ed80aa55;
+
+  margin:10px 5px;
+
+}
+
+
+
+.btn.secondary{
+
+  background:linear-gradient(135deg,#c5a2ff,#a985ed);
+
+}
+
+
+
+.btn.soft{
+
+  background:#ffe4ef;
+
+  color:#c94f82;
+
+  box-shadow:none;
+
+}
+
+
+
+.small{font-size:14px;color:#a47b90}
+
+
+
+.sticker{
+
+  display:inline-block;
+
+  font-size:32px;
+
+  margin:4px;
+
+  animation:wobble 3s infinite ease-in-out;
+
+}
+
+
+
+@keyframes wobble{
+
+  0%,100%{transform:rotate(-8deg)}
+
+  50%{transform:rotate(8deg)}
+
+}
+
+
+
+.pills{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  justify-content:center;
+
+  gap:8px;
+
+  margin:15px 0;
+
+}
+
+
+
+.pill{
+
+  padding:9px 15px;
+
+  background:#fff0f6;
+
+  border:1px solid #ffd5e5;
+
+  border-radius:25px;
+
+  font-size:16px;
+
+}
+
+
+
+.cake{
+
+  font-size:110px;
+
+  cursor:pointer;
+
+  user-select:none;
+
+  transition:.3s;
+
+}
+
+
+
+.cake:hover{transform:scale(1.08)}
+
+
+
+.gift{
+
+  font-size:120px;
+
+  cursor:pointer;
+
+  animation:bob 1.5s infinite;
+
+}
+
+
+
+.letter{
+
+  text-align:left;
+
+  background:#fff9e9;
+
+  border:2px dashed #f5c7d7;
+
+  padding:24px;
+
+  border-radius:18px;
+
+  transform:rotate(-1deg);
+
+  line-height:1.8;
+
+  font-size:18px;
+
+}
+
+
+
+/* PHOTO GALLERY */
+
+
+
+.photoGallery{
+
+  display:grid;
+
+  grid-template-columns:1fr 1fr;
+
+  gap:15px;
+
+  width:100%;
+
+  margin:22px 0;
+
+}
+
+
+
+.photoCard{
+
+  background:#fff0f6;
+
+  padding:9px;
+
+  border-radius:22px;
+
+  border:2px solid #ffd5e5;
+
+  box-shadow:0 8px 22px #e98aaf25;
+
+  overflow:hidden;
+
+  transition:.3s;
+
+}
+
+
+
+.photoCard:hover{
+
+  transform:translateY(-6px) rotate(-1deg);
+
+}
+
+
+
+.photoCard img{
+
+  width:100%;
+
+  height:240px;
+
+  object-fit:cover;
+
+  border-radius:15px;
+
+  display:block;
+
+}
+
+
+
+.photoCaption{
+
+  padding:8px 2px 2px;
+
+  text-align:center;
+
+}
+
+
+
+.photoCaption span{font-size:25px}
+
+
+
+.photoCaption p{
+
+  font-size:16px;
+
+  font-weight:700;
+
+  margin:3px;
+
+  color:#d6538c;
+
+}
+
+
+
+/* QUIZ */
+
+
+
+.quizOption{
+
+  display:block;
+
+  width:100%;
+
+  max-width:420px;
+
+  margin:9px auto;
+
+  background:#fff0f6;
+
+  border:2px solid #ffd4e5;
+
+  color:#9c5273;
+
+  padding:13px;
+
+  border-radius:18px;
+
+  font-size:17px;
+
+}
+
+
+
+.quizOption:hover{background:#ffe0ed}
+
+
+
+.jar{
+
+  font-size:90px;
+
+  cursor:pointer;
+
+  animation:bob 2s infinite;
+
+}
+
+
+
+.wish{
+
+  background:#fff4c9;
+
+  border-radius:18px;
+
+  padding:18px;
+
+  margin:12px 0;
+
+  font-size:19px;
+
+  animation:appear .4s;
+
+}
+
+
+
+.finalHeart{
+
+  font-size:100px;
+
+  animation:heartbeat 1s infinite;
+
+}
+
+
+
+@keyframes heartbeat{
+
+  50%{transform:scale(1.16)}
+
+}
+
+
+
+.footer{
+
+  text-align:center;
+
+  padding:15px;
+
+  color:#b17c95;
+
+  font-size:13px;
+
+}
+
+
+
+#toast{
+
+  position:fixed;
+
+  left:50%;
+
+  bottom:20px;
+
+  transform:translateX(-50%);
+
+  background:#7b4961;
+
+  color:white;
+
+  padding:12px 22px;
+
+  border-radius:30px;
+
+  z-index:20;
+
+  opacity:0;
+
+  pointer-events:none;
+
+  transition:.3s;
+
+  text-align:center;
+
+  width:max-content;
+
+  max-width:90%;
+
+}
+
+
+
+#toast.show{opacity:1}
+
+
+
+.confetti{
+
+  position:fixed;
+
+  top:-20px;
+
+  z-index:30;
+
+  pointer-events:none;
+
+  animation:fall 3.2s linear forwards;
+
+}
+
+
+
+@keyframes fall{
+
+  to{transform:translateY(110vh) rotate(800deg);opacity:0}
+
+}
+
+
+
+@media(max-width:480px){
+
+  .app{padding:12px}
+
+  .card{padding:24px 15px}
+
+  .photoGallery{grid-template-columns:1fr}
+
+  .photoCard img{height:280px}
+
+  p{font-size:17px}
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<div id="floaters"></div>
+
+
+
+<!-- MUSIC PLAYER -->
+
+<div id="musicPlayer">
+
+  <iframe
+
+    id="song"
+
+    title="Birthday background music"
+
+    width="1"
+
+    height="1"
+
+    src="about:blank"
+
+    allow="autoplay; encrypted-media"
+
+    referrerpolicy="strict-origin-when-cross-origin">
+
+  </iframe>
+
+</div>
+
+
+
+<div class="app">
+
+
+
+  <div class="topline">
+
+    <div class="logo">💗 your Day</div>
+
+    <div id="stepText">A little surprise 🫠 from your Deewana 🤭✨</div>
+
+  </div>
+
+
+
+  <div class="progress">
+
+    <div id="progressBar"></div>
+
+  </div>
+
+
+
+  <!-- SCREEN 1 -->
+
+  <section class="screen active" id="screen1">
+
+    <div class="card">
+
+      <div class="pills">
+
+        <span class="pill">🎀 A special day</span>
+
+        <span class="pill">💗 Made with प्यार 🫂</span>
+
+      </div>
+
+
+
+      <div class="emojiHero">🎁</div>
+
+      <div class="script">Hey sugli कन्या 😂!</div>
+
+
+
+      <h1>Something special is waiting...</h1>
+
+
+
+      <p>
+
+        मैने कुछ बनाया है तेरे लिए क्या पता तेरे को पसंद आये
+
+        just for your birthday! 🥹
+
+      </p>
+
+
+
+      <div class="sticker">🧸 🌷 🦋 🎀</div>
+
+      <br>
+
+
+
+      <button class="btn" onclick="startSurprise()">
+
+        Start Surprise 💝
+
+      </button>
+
+
+
+      <p class="small">
+
+        P.S. Keep tapping... there are many surprises ahead!
+
+      </p>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SCREEN 2 -->
+
+  <section class="screen" id="screen2">
+
+    <div class="card">
+
+      <div class="emojiHero">🌸</div>
+
+      <div class="script">A little reminder...</div>
+
+
+
+      <h2>Today is all about my baby 🙂💕!</h2>
+
+
+
+      <p>
+
+        Hanumanji ki kripa se Tera agla saal bhut accha Jaye mere saath 🤭.
+
+      </p>
+
+
+
+      <div class="pills">
+
+        <span class="pill">✨ Happiness</span>
+
+        <span class="pill">🌷 Smiles</span>
+
+        <span class="pill">🦋 Magic</span>
+
+      </div>
+
+
+
+      <button class="btn" onclick="next()">
+
+        Next खटका दबा दो 😂💗
+
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SCREEN 3 -->
+
+  <section class="screen" id="screen3">
+
+    <div class="card">
+
+      <div class="script">Make a wish!</div>
+
+      <h2>It's online cake time 🎂</h2>
+
+
+
+      <p>Tap the cake to blow out the candles!</p>
+
+
+
+      <div class="cake" id="cake" onclick="blowCandles()">
+
+        🎂
+
+      </div>
+
+
+
+      <p id="cakeMessage">
+
+        Close your eyes and make a beautiful wish. 🌟
+
+      </p>
+
+
+
+      <button class="btn" onclick="blowCandles()">
+
+        एक बार दबा दे candles को  🕯️
+
+      </button>
+
+
+
+      <button class="btn soft" onclick="next()">
+
+        Continue
+
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SCREEN 4 -->
+
+  <section class="screen" id="screen4">
+
+    <div class="card">
+
+      <div class="script">A gift for you!</div>
+
+      <h2>Open your little gift 🎀</h2>
+
+
+
+      <p>There is a surprise hidden inside...</p>
+
+
+
+      <div class="gift" id="gift" onclick="openGift()">
+
+        🎁
+
+      </div>
+
+
+
+      <p id="giftMessage">Tap the gift box!</p>
+
+
+
+      <button class="btn" onclick="openGift()">
+
+        खोल इसको💝
+
+      </button>
+
+
+
+      <button class="btn soft" onclick="next()">
+
+        Next
+
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SCREEN 5 -->
+
+  <section class="screen" id="screen5">
+
+    <div class="card">
+
+      <div class="script">A little note for you</div>
+
+      <h2>Dear Sangeeta 💌</h2>
+
+
+
+      <div class="letter">
+
+        Dear baby 😙,<br><br>
+
+
+
+        On your special day, I just want to wish you
+
+        endless happiness, good health, beautiful
+
+        memories and countless reasons to smile.<br><br>
+
+
+
+        Bhagwan kare tu hmesha khush rahe aur aise hi badiya rahe
+
+        Jeevan me jo bhi plan h wo success ho
+
+        Hmesha mere saath rahe aur agli baar ladai kii to pitegi 🔪🔪.<br><br>
+
+
+
+        Keep being your lovely, unique self. You
+
+        deserve a birthday as wonderful as the
+
+        happiness you bring to the people around you.<br><br>
+
+
+
+        Have the happiest birthday! 🎀 Baby 💝😘<br><br>
+
+
+
+        <span class="script">
+
+          With lots of good wishes from your vivek💗
+
+        </span>
+
+      </div>
+
+
+
+      <button class="btn" onclick="next()">
+
+        One more surprise 🌷
+
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SCREEN 6 -->
+
+  <section class="screen" id="screen6">
+
+    <div class="card">
+
+      <div class="script">Let's play!</div>
+
+      <h2>A tiny birthday quiz 🧁</h2>
+
+
+
+      <p id="quizQuestion">
+
+        Kuch कर्म तू भी तो कर!
+
+      </p>
+
+
+
+      <div id="quizOptions">
+
+        <button class="quizOption" onclick="answerQuiz(0)">
+
+          A. Aage se no युद्ध only प्यार ही प्यार 💗
+
+        </button>
+
+
+
+        <button class="quizOption" onclick="answerQuiz(1)">
+
+          B. Thoda sa pyar ❤️💘
+
+        </button>
+
+
+
+        <button class="quizOption" onclick="answerQuiz(0)">
+
+          C. Ek do photo bhej de tere WhatsApp per
+
+        </button>
+
+      </div>
+
+
+
+      <p id="quizResult"></p>
+
+
+
+      <button class="btn" onclick="next()">
+
+        Next surprise ✨
+
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SCREEN 7: PHOTO GALLERY -->
+
+  <section class="screen" id="screen7">
+
+    <div class="card">
+
+
+
+      <div class="script">Our Special Memories 💗</div>
+
+      <h2>A Little Photo Gallery 📸</h2>
+
+
+
+      <p>
+
+        Some beautiful moments deserve a special place. 🌸
+
+      </p>
+
+
+
+      <div class="photoGallery">
+
+
+
+        <div class="photoCard">
+
+          <img
+
+            src="images/sangeeta1.jpg"
+
+            alt="Sangeeta sitting on a sofa"
+
+            loading="lazy"
+
+          >
+
+
+
+          <div class="photoCaption">
+
+            <span>🌷</span>
+
+            <p>A beautiful moment</p>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="photoCard">
+
+          <img
+
+            src="images/sangeeta2.jpg"
+
+            alt="Sangeeta enjoying a study break"
+
+            loading="lazy"
+
+          >
+
+
+
+          <div class="photoCaption">
+
+            <span>🧸</span>
+
+            <p> little memory</p>
+
+          </div>
+
+        </div>
+
+
+
+      </div>
+
+
+
+      <div class="pills">
+
+        <span class="pill">💗 Precious memories</span>
+
+        <span class="pill">✨ Special moments</span>
+
+      </div>
+
+
+
+      <button class="btn" onclick="next()">
+
+        Keep going 💝
+
+      </button>
+
+
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SCREEN 8 -->
+
+  <section class="screen" id="screen8">
+
+    <div class="card">
+
+      <div class="script">Wish jar ✨</div>
+
+      <h2>Pick a little wish!</h2>
+
+
+
+      <p>Tap the jar to reveal a birthday wish.</p>
+
+
+
+      <div class="jar" onclick="pickWish()">🫙</div>
+
+
+
+      <div id="wishText" class="wish">
+
+        A little bit of birthday magic is waiting...
+
+      </div>
+
+
+
+      <button class="btn" onclick="pickWish()">
+
+        Pick another wish 🌟
+
+      </button>
+
+
+
+      <button class="btn soft" onclick="next()">
+
+        Final surprise 🎀
+
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SCREEN 9 -->
+
+  <section class="screen" id="screen9">
+
+    <div class="card">
+
+      <div class="script">And finally...</div>
+
+
+
+      <div class="finalHeart">💗</div>
+
+
+
+      <h1>Happy Birthday!</h1>
+
+      <h2>Sangeeta 🎂</h2>
+
+
+
+      <p>
+
+        May your life always sparkle with joy,
+
+        kindness, laughter and beautiful surprises.
+
+      </p>
+
+
+
+      <div class="sticker">🌷 🧸 🎀 🦋 🌸</div>
+
+
+
+      <p class="script">
+
+        Stay happy and keep shining!
+
+      </p>
+
+
+
+      <button class="btn" onclick="celebrate()">
+
+        Celebrate again! 🎉
+
+      </button>
+
+
+
+      <button class="btn secondary" onclick="restart()">
+
+        Replay the surprises ↻
+
+      </button>
+
+    </div>
+
+  </section>
+
+
+
+  <div class="footer">
+
+    Made for a special birthday 💗
+
+  </div>
+
+
+
+</div>
+
+
+
+<div id="toast"></div>
+
+
+
+<script>
+
+
+
+let currentScreen = 1;
+
+let musicStarted = false;
+
+let candlesBlown = false;
+
+let giftOpened = false;
+
+
+
+const totalScreens = 9;
+
+
+
+function showScreen(n){
+
+
+
+  document.querySelectorAll('.screen')
+
+    .forEach(s=>s.classList.remove('active'));
+
+
+
+  document.getElementById('screen'+n)
+
+    .classList.add('active');
+
+
+
+  currentScreen = n;
+
+
+
+  document.getElementById('progressBar').style.width =
+
+    ((n-1)/(totalScreens-1)*100)+'%';
+
+
+
+  document.getElementById('stepText').textContent =
+
+    'Surprise '+n+' of '+totalScreens;
+
+
+
+  window.scrollTo({top:0,behavior:'smooth'});
+
+
+
+  if(n===9) celebrate();
+
+}
+
+
+
+/* MUSIC */
+
+
+
+function startMusic(){
+
+
+
+  if(musicStarted) return;
+
+
+
+  const player = document.getElementById('song');
+
+
+
+  player.src =
+
+    'https://www.youtube-nocookie.com/embed/mt9xg0mmt28?autoplay=1&rel=0';
+
+
+
+  musicStarted = true;
+
+}
+
+
+
+function startSurprise(){
+
+  startMusic();
+
+  showScreen(2);
+
+}
+
+
+
+function next(){
+
+  if(currentScreen < totalScreens){
+
+    showScreen(currentScreen+1);
+
+  }
+
+}
+
+
+
+function restart(){
+
+  showScreen(1);
+
+}
+
+
+
+/* CAKE */
+
+
+
+function blowCandles(){
+
+
+
+  if(candlesBlown){
+
+    showToast('Your wish is already on its way! 🌟');
+
+    return;
+
+  }
+
+
+
+  candlesBlown = true;
+
+
+
+  document.getElementById('cake').textContent='🍰';
+
+
+
+  document.getElementById('cakeMessage').textContent =
+
+    'Whoooosh! Candles blown! May your wish come true! 💫';
+
+
+
+  showToast('Wish sent to the birthday universe! 💗');
+
+
+
+  confetti(45);
+
+}
+
+
+
+/* GIFT */
+
+
+
+function openGift(){
+
+
+
+  if(giftOpened){
+
+    showToast('The gift is already yours! 🎀');
+
+    return;
+
+  }
+
+
+
+  giftOpened = true;
+
+
+
+  document.getElementById('gift').textContent='💝';
+
+
+
+  document.getElementById('giftMessage').textContent =
+
+    'Surprise! Your gift is a whole day full of smiles, joy and good wishes! 🥹';
+
+
+
+  confetti(30);
+
+}
+
+
+
+/* QUIZ */
+
+
+
+function answerQuiz(correct){
+
+
+
+  const result = document.getElementById('quizResult');
+
+
+
+  if(correct){
+
+
+
+    result.textContent =
+
+      'Correct! Cake and happiness are always a great combination! 🎂💗';
+
+
+
+    result.style.color='#d94e87';
+
+
+
+  }else{
+
+
+
+    result.textContent =
+
+      'Haha, try again! Think of cake and happiness. 😄';
+
+
+
+    result.style.color='#a47b90';
+
+  }
+
+}
+
+
+
+/* WISH JAR */
+
+
+
+const wishes=[
+
+
+
+  'May every little dream of yours find its way to you. 🌷',
+
+
+
+  'May your days be full of laughter and lovely surprises. 🦋',
+
+
+
+  'May you always find a reason to smile. 💗',
+
+
+
+  'May this year bring new adventures and happy memories. 🎀',
+
+
+
+  'May kindness and happiness follow you everywhere. 🌸',
+
+
+
+  'May your brightest days still be ahead of you. ✨',
+
+
+
+  'May you always believe in the wonderful things you can do. 🧸'
+
+
+
+];
+
+
+
+function pickWish(){
+
+
+
+  const wish =
+
+    wishes[Math.floor(Math.random()*wishes.length)];
+
+
+
+  document.getElementById('wishText').textContent=wish;
+
+}
+
+
+
+/* CELEBRATION */
+
+
+
+function celebrate(){
+
+
+
+  confetti(100);
+
+
+
+  showToast('Happy Birthday Sangeeta! 🎉💗');
+
+}
+
+
+
+function confetti(amount){
+
+
+
+  const symbols=['💗','🎀','🌸','✨','💜','🦋','🎉'];
+
+
+
+  for(let i=0;i<amount;i++){
+
+
+
+    const el=document.createElement('div');
+
+
+
+    el.className='confetti';
+
+
+
+    el.textContent =
+
+      symbols[Math.floor(Math.random()*symbols.length)];
+
+
+
+    el.style.left=Math.random()*100+'vw';
+
+
+
+    el.style.fontSize=(16+Math.random()*22)+'px';
+
+
+
+    el.style.animationDuration=(2+Math.ran
+
+dom()*2)+'s';
+
+
+
+    document.body.appendChild(el);
+
+
+
+    setTimeout(()=>el.remove(),4500);
+
+  }
+
+}
+
+
+
+/* TOAST MESSAGE */
+
+
+
+function showToast(message){
+
+
+
+  const toast=document.getElementById('toast');
+
+
+
+  toast.textContent=message;
+
+
+
+  toast.classList.add('show');
+
+
+
+  setTimeout(()=>{
+
+    toast.classList.remove('show');
+
+  },2400);
+
+}
+
+
+
+/* FLOATING EMOJIS */
+
+
+
+const floatingSymbols=[
+
+  '💗','🌸','✨','🎀','🦋','💜','🌷'
+
+];
+
+
+
+setInterval(()=>{
+
+
+
+  const el=document.createElement('span');
+
+
+
+  el.className='floater';
+
+
+
+  el.textContent =
+
+    floatingSymbols[
+
+      Math.floor(Math.random()*floatingSymbols.length)
+
+    ];
+
+
+
+  el.style.left=Math.random()*100+'%';
+
+
+
+  el.style.fontSize=(17+Math.random()*20)+'px';
+
+
+
+  el.style.animationDuration=(7+Math.random()*7)+'s';
+
+
+
+  document.getElementById('floaters').appendChild(el);
+
+
+
+  setTimeout(()=>el.remove(),15000);
+
+
+
+},650);
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
